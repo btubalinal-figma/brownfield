@@ -1,10 +1,34 @@
 .pageWrap {
   min-height: 100vh;
-  background-color: #f3f4f6;
+  background-color: #fef7ff;
 }
 
 .mainArea {
   padding: 24px 24px 40px;
+}
+
+.otherFlows {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #cac4d0;
+  border-radius: 12px;
+  background-color: #fef7ff;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.otherFlowsLink {
+  color: #6750a4;
+  text-decoration: none;
+}
+
+.otherFlowsDot {
+  color: #49454f;
 }
 
 .gridStats {
@@ -15,18 +39,126 @@
 }
 
 .sectionTitle {
-  font-size: 20px;
-  font-weight: 600;
-  color: #374151;
+  font-size: 22px;
+  font-weight: 400;
+  color: #1d1b20;
   margin: 0;
 }
 
+.statCard {
+  display: flex;
+  flex-direction: column;
+  background-color: #fef7ff;
+  border: 1px solid #cac4d0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+}
+
+.statCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+.statCardAvatar {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: #eaddff;
+  color: #4f378a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.statCardHeadline {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1d1b20;
+}
+
+.statCardSupporting {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #49454f;
+}
+
+.statCardMedia {
+  height: 160px;
+  background-color: #ece6f0;
+  color: #79747e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.statCardMediaLabel {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #79747e;
+}
+
+.statCardBody {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statCardBodyTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d1b20;
+}
+
+.statCardBodySubtitle {
+  margin: 0;
+  font-size: 12px;
+  color: #49454f;
+}
+
+.statCardBodyText {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #49454f;
+}
+
+.statCardActions {
+  padding: 0 16px 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.primaryPillButton {
+  background-color: #6750a4;
+  color: #ffffff;
+  border: none;
+  border-radius: 9999px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 .cardPanel {
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
+  background: #fef7ff;
+  border: 1px solid #cac4d0;
+  border-radius: 12px;
   padding: 20px 24px;
   margin-top: 24px;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
 }
 
 @media (max-width: 1024px) {
